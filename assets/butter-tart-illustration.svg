@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-labelledby="title desc">
+  <title id="title">Butter tart illustration</title>
+  <desc id="desc">Original illustration of golden Canadian butter tarts on a pale green tabletop.</desc>
+  <rect width="900" height="650" fill="#e9eee8"/>
+  <rect y="440" width="900" height="210" fill="#d9e0d4"/>
+  <ellipse cx="450" cy="371" rx="330" ry="176" fill="#fffdf8"/>
+  <ellipse cx="450" cy="365" rx="278" ry="132" fill="#d8d1c1"/>
+  <g stroke="#a76b3d" stroke-width="15">
+    <path d="M215 330l24-47 50-17 49 24 13 54-35 45-59 8-47-25z" fill="#d79a5e"/>
+    <path d="M370 306l29-48 54-9 43 31 5 54-42 38-57-7-39-29z" fill="#dba268"/>
+    <path d="M532 326l27-48 53-13 47 28 11 55-39 42-58-3-42-32z" fill="#d49457"/>
+    <path d="M323 406l23-46 51-17 47 26 9 53-37 40-57 2-43-30z" fill="#d89c61"/>
+    <path d="M493 412l28-47 52-13 48 30 7 54-42 38-58-4-40-33z" fill="#dba268"/>
+  </g>
+  <g fill="#9d5931">
+    <ellipse cx="285" cy="330" rx="28" ry="19"/><ellipse cx="445" cy="311" rx="31" ry="20"/>
+    <ellipse cx="603" cy="333" rx="30" ry="20"/><ellipse cx="390" cy="410" rx="30" ry="20"/>
+    <ellipse cx="574" cy="414" rx="29" ry="19"/>
+  </g>
+  <text x="450" y="575" text-anchor="middle" fill="#4a5747" font-family="Georgia,serif" font-size="35">BUTTER TARTS</text>
+</svg>

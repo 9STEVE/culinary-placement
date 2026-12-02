@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-labelledby="title desc">
+  <title id="title">Plating photo placeholder</title>
+  <desc id="desc">Illustration of a plated meal on a light table. Replace with a photo of your own dish.</desc>
+  <rect width="900" height="650" fill="#f3ede5"/><rect y="478" width="900" height="172" fill="#e1d5c7"/><ellipse cx="450" cy="346" rx="252" ry="182" fill="#fffdf9"/><ellipse cx="450" cy="346" rx="198" ry="133" fill="#e7e5d7"/><path d="M342 381c40-83 155-100 218-20-26 77-153 104-218 20z" fill="#a8b68e"/><path d="M373 347c53-55 125-53 164-12-29 59-109 74-164 12z" fill="#d7a773"/><circle cx="496" cy="318" r="24" fill="#c87653"/><circle cx="412" cy="376" r="16" fill="#c87653"/><path d="M270 220l49-47m261 49 51-47" stroke="#a5886d" stroke-width="9" stroke-linecap="round"/><text x="450" y="585" text-anchor="middle" fill="#594c40" font-family="Arial,sans-serif" font-size="29" letter-spacing="3">ADD YOUR PLATED-DISH PHOTO</text>
+</svg>
