@@ -85,9 +85,9 @@ figure figcaption { color: var(--muted); font-size: .83rem; }
 .page-intro { max-width: 790px; margin: 0 auto; padding: 76px 0 20px; text-align: center; }
 .page-intro .lead { margin: 18px auto 0; }
 .about-layout, .internship-intro { display: grid; grid-template-columns: .82fr 1.18fr; align-items: center; gap: clamp(40px, 8vw, 100px); }
-.about-photo, .internship-photo { margin: 0; }
+.about-photo { margin: 0; }
 .about-photo img { width: 100%; height: 510px; object-fit: cover; object-position: center 25%; }
-.about-photo figcaption, .internship-photo figcaption { padding-top: 12px; }
+.about-photo figcaption { padding-top: 12px; }
 .about-copy h2, .internship-intro h2 { margin-bottom: 20px; }
 .about-copy > p:not(.eyebrow), .internship-intro > div > p:not(.eyebrow) { color: var(--muted); }
 .edit-note { margin-top: 22px; padding: 16px 18px; border-left: 3px solid #a9b49e; background: var(--soft); color: #555b54; font-size: .9rem; }
@@ -134,8 +134,7 @@ figure figcaption { color: var(--muted); font-size: .83rem; }
 .lightbox-image { max-width: 100%; max-height: 74vh; margin-inline: auto; object-fit: contain; }
 .lightbox-caption { margin: 14px 0 0; color: #e0e0e0; text-align: center; }
 
-.internship-intro { grid-template-columns: 1fr .9fr; }
-.internship-photo img { width: 100%; height: 360px; object-fit: cover; }
+.internship-intro { grid-template-columns: 1fr; }
 .check-list { max-width: 850px; margin: 0 auto; padding: 0; list-style: none; }
 .check-list li { position: relative; padding: 15px 18px 15px 49px; border-bottom: 1px solid var(--line); color: #555b54; }
 .check-list li::before { position: absolute; top: 15px; left: 13px; color: var(--accent-dark); font-size: 1.1rem; content: "✓"; }
@@ -146,7 +145,7 @@ figure figcaption { color: var(--muted); font-size: .83rem; }
 .timeline h3 { margin-bottom: 9px; font-size: 1.28rem; }
 .timeline p { color: var(--muted); font-size: .87rem; }
 
-.credential-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.credential-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
 .credential-card { margin: 0; background: var(--white); }
 .credential-card > img, .certificate-preview { width: 100%; height: 320px; object-fit: cover; }
 .credential-card > img { object-position: center 26%; }
@@ -203,7 +202,6 @@ figure figcaption { color: var(--muted); font-size: .83rem; }
   .feature-card, .plain-card { min-height: auto; }
   .about-layout, .internship-intro { grid-template-columns: 1fr; gap: 30px; }
   .about-photo img { height: 440px; }
-  .internship-photo img { height: 280px; }
   .number-grid li, .answer-list li { min-height: 0; }
   .gallery-grid { gap: 24px; }
   .gallery-trigger img { height: 340px; }
